@@ -1,0 +1,7 @@
+typhoon-ocr
+beautifulsoup4
+lxml
+python-dotenv
+pdf2image
+opencv-python
+pillow

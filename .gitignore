@@ -1,0 +1,29 @@
+# Environment
+.env
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.venv/
+venv/
+
+# Data & output — keep folders but not contents
+data/*
+output/*
+!data/.gitkeep
+!output/.gitkeep
+
+# Debug artifacts
+*.png
+*.md
+!README.md
+
+# macOS
+.DS_Store
+
+# IDE
+.vscode/
+.idea/
+*.cursor*
